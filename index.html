@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="start" class="screen active">
+      <h1>Quiz <span>Master</span></h1>
+      <p class="sub">Teste seus conhecimentos contra o relógio.</p>
+      <label for="category">Categoria</label>
+      <select id="category">
+        <option value="all">Todas</option>
+        <option value="geral">Conhecimentos gerais</option>
+        <option value="ciencia">Ciência</option>
+        <option value="tecnologia">Tecnologia</option>
+      </select>
+      <label for="difficulty">Tempo por pergunta</label>
+      <select id="difficulty">
+        <option value="20">Fácil (20s)</option>
+        <option value="12" selected>Médio (12s)</option>
+        <option value="7">Difícil (7s)</option>
+      </select>
+      <button id="startBtn" class="btn">Começar</button>
+      <p class="record">Recorde: <strong id="highScore">0</strong> pts</p>
+    </section>
+
+    <section id="quiz" class="screen">
+      <div class="top">
+        <span id="progressText">1/10</span>
+        <span id="scoreText">0 pts</span>
+      </div>
+      <div class="bar"><div id="progressBar"></div></div>
+      <div class="timer"><div id="timerBar"></div></div>
+      <p id="timeLeft" class="time">12s</p>
+      <h2 id="question">Pergunta</h2>
+      <div id="answers" class="answers"></div>
+      <button id="nextBtn" class="btn hidden">Próxima</button>
+    </section>
+
+    <section id="result" class="screen">
+      <h1>Fim de <span>jogo</span></h1>
+      <p id="finalScore" class="big">0 pts</p>
+      <p id="finalMsg" class="sub"></p>
+      <ul id="review" class="review"></ul>
+      <button id="restartBtn" class="btn">Jogar novamente</button>
+    </section>
+  </main>
+  <script src="../js/app.js"></script>
+</body>
+</html>
